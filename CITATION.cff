@@ -3,9 +3,9 @@ message: "If you use this work, please cite it using these metadata."
 type: report
 title: "Mechanical Logic of Inference Boundaries: A Formal Verifier under the Creator-Critic Dichotomy"
 authors:
-  - family-names: "Pridonov"
-    given-names: "Alexey"
-version: "1.0"
+- family-names: Pridonov
+  given-names: Alexey
+version: 1.0
 date-released: 2026-12-18
 doi: 10.5281/zenodo.25392459
 license: CC-BY-4.0
