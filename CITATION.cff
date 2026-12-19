@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use or reference this work, please cite it using these metadata."
+message: "If you use this work, please cite it using these metadata."
 type: report
-title: "Механическая логика границ вывода: формальный верификатор при дихотомии творец - критик"
+title: "Mechanical Logic of Inference Boundaries: A Formal Verifier under the Creator-Critic Dichotomy"
 authors:
   - family-names: "Pridonov"
     given-names: "Alexey"
